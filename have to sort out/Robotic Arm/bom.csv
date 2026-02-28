@@ -1,0 +1,8 @@
+﻿Name,Quantity,Component
+"P1",1,"5 , 5  Power Supply"
+"U1, U3",2," Quad XOR gate"
+"U2, U5",2," Quad AND gate"
+"U4",1," Quad OR gate"
+"D6, D7, D8, D9, D10",5,"Red LED"
+"R6, R7, R8, R9, R11",5,"220 kΩ Resistor"
+"SW1, SW2",2," DIP Switch SPST x 4"
